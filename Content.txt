@@ -1,0 +1,290 @@
+
+- Navbar sction
+    EduLearn
+
+    { label: "Home", id: "hero" },
+    { label: "About", id: "about" },
+    { label: "Courses", id: "courses" },
+    { label: "Reviews", id: "reviews" },
+    { label: "Contact", id: "contact" },
+
+
+- Hero Section
+
+Transform Your Future Through Learning
+
+Join thousands of students mastering new skills with our expert-led
+courses. Start your learning journey today and unlock your potential.
+
+
+- About Section 
+
+import { FaBookOpen, FaUsers, FaCertificate, FaClock } from "react-icons/fa";
+const features = [
+  {
+    id: 1,
+    icon: <FaBookOpen />,
+    title: "Expert-Led Courses",
+    desc: "Learn from industry professionals with years of real-world experience and proven track records.",
+  },
+  {
+    id: 2,
+    icon: <FaUsers />,
+    title: "Community Driven",
+    desc: "Join a vibrant community of learners, share knowledge, and grow together with peers worldwide.",
+  },
+  {
+    id: 3,
+    icon: <FaCertificate />,
+    title: "Certified Learning",
+    desc: "Earn recognized certificates upon completion to showcase your skills to employers and clients.",
+  },
+  {
+    id: 4,
+    icon: <FaClock />,
+    title: "Flexible Schedule",
+    desc: "Learn at your own pace with 24/7 access to course materials and lifetime access to content.",
+  },
+];
+
+ We're dedicated to providing world-class education that empowers learners
+          to achieve their goals. Our platform combines cutting-edge technology with proven
+          teaching methodologies.
+
+
+- mission section
+
+To democratize education by making high-quality learning accessible
+              to everyone, regardless of their background or location. We believe
+              that knowledge is the key to unlocking human potential.
+
+              Personalized learning paths
+              Industry-relevant curriculum
+              Continuous support and mentorship
+
+
+Trusted by students and professionals worldwide for transformative
+              learning experiences.
+
+
+
+- Courses Section
+
+import { FaStar, FaUsers, FaClock, FaBookOpen } from "react-icons/fa";
+import { LuX } from "react-icons/lu";
+
+
+const courses = [
+  {
+    id: 1,
+    level: "Beginner",
+    title: "Complete Web Development",
+    desc: "Master HTML, CSS, JavaScript, React, and Node.js to become a full-stack developer.",
+    duration: "12 weeks",
+    students: "15,234",
+    price: "$99",
+    rating: 4.9,
+    tags: ["Live Projects", "Career Support", "Certificate"],
+    syllabus: [
+      "HTML, CSS, JavaScript Basics",
+      "React & State Management",
+      "Backend with Node.js & Express",
+      "MongoDB Database",
+      "Final Fullstack Project",
+    ],
+  },
+    {
+        id: 2,
+        level: "Intermediate",
+        title: "Data Science & Machine Learning",
+        desc: "Learn Python, data analysis, visualization, and machine learning algorithms.",
+        duration: "10 weeks",
+        students: "8,765",
+        price: "$129",
+        rating: 4.8,
+        tags: ["Hands-on", "Projects", "Certificate"],
+        syllabus: [
+        "Python for Data Science",
+        "Data Analysis with Pandas",
+        "Data Visualization with Matplotlib & Seaborn",
+        "Machine Learning Algorithms",
+        "Capstone Project",
+        ],
+    },
+    {
+        id: 3,
+        level: "Advanced",
+        title: "Digital Marketing Mastery",
+        desc: "Comprehensive course on SEO, SEM, content marketing, and social media strategies.",
+        duration: "8 weeks",
+        students: "5,432",
+        price: "$89",
+        rating: 4.7,
+        tags: ["Real-world", "Case Studies", "Certificate"],
+        syllabus: [
+        "SEO Fundamentals",
+        "Content Marketing Strategies",
+        "Social Media Marketing",
+        "Email Marketing Campaigns",
+        "Marketing Analytics",
+        ],
+    },
+    {
+        id: 4,
+        level: "Beginner",
+        title: "UI/UX Design Essentials",
+        desc: "Learn design principles, wireframing, prototyping, and user research techniques.",
+        duration: "6 weeks",
+        students: "3,210",
+        price: "$79",
+        rating: 4.6,
+        tags: ["Portfolio", "Tools", "Certificate"],
+        syllabus: [
+        "Design Principles",
+        "Wireframing & Prototyping",
+        "User Research Methods",
+        "Design Tools (Figma, Sketch)",
+        "Final Design Project",
+        ],
+    },
+    {
+        id: 5,
+        level: "Intermediate",
+        title: "Cloud Computing with AWS",
+        desc: "Get hands-on experience with AWS services, architecture, and deployment strategies.",
+        duration: "10 weeks",
+        students: "4,567",
+        price: "$149",
+        rating: 4.8,
+        tags: ["Labs", "Projects", "Certificate"],
+        syllabus: [
+        "AWS Fundamentals",
+        "EC2, S3, RDS Services",
+        "Serverless Architecture",
+        "Security Best Practices",
+        "Cloud Deployment Project",
+        ],
+    },
+    {
+        id: 6,
+        level: "Advanced",
+        title: "Cybersecurity Fundamentals",
+        desc: "Learn about network security, ethical hacking, and risk management strategies.",
+        duration: "8 weeks",
+        students: "2,345",
+        price: "$119",
+        rating: 4.7,
+        tags: ["Labs", "Cert Prep", "Certificate"],
+        syllabus: [
+        "Network Security Basics",
+        "Ethical Hacking Techniques",
+        "Risk Management",
+        "Security Tools & Practices",
+        "Final Security Assessment Project",
+        ],
+    },
+];
+
+
+ Explore our most popular courses designed by industry experts to help
+          you master in-demand skills and advance your career.
+
+
+
+- Testimonials Section
+
+const testimonials = [
+  {
+    id: 1,
+    name: "Sarah Johnson",
+    role: "Software Developer at Tech Corp",
+    review:
+      "EduLearn transformed my career! The web development course was comprehensive and the instructors were incredibly supportive. I landed my dream job within 3 months of completing the course.",
+    rating: 5,
+  },
+  {
+    id: 2,
+    name: "Michael Smith",
+    role: "Data Analyst at FinTech Ltd",
+    review:
+      "The data science program exceeded my expectations. The hands-on projects gave me real-world experience and boosted my confidence.",
+    rating: 5,
+  },
+  {
+    id: 3,
+    name: "Emily Davis",
+    role: "Digital Marketer at GrowthHub",
+    review:
+      "Amazing experience! The digital marketing course helped me launch my own agency. Highly recommend EduLearn to anyone.",
+    rating: 4,
+  },
+  {
+    id: 4,
+    name: "David Wilson",
+    role: "UX Designer at Creative Studio",
+    review:
+      "The UI/UX design course was fantastic. The mentors guided me step by step and my portfolio improved a lot.",
+    rating: 5,
+  },
+  {
+    id: 5,
+    name: "Sophia Lee",
+    role: "Frontend Engineer at StartupX",
+    review:
+      "I loved the projects! They were challenging but practical. This course gave me real confidence as a developer.",
+    rating: 4,
+  },
+  {
+    id: 6,
+    name: "James Brown",
+    role: "Product Manager at Innovate Inc",
+    review:
+      "EduLearn made me industry-ready. The blend of theory and practice was exactly what I needed to grow in my career.",
+    rating: 5,
+  },
+];
+
+const stats = [
+  { value: "4.9/5", label: "Average Rating" },
+  { value: "50K+", label: "Happy Students" },
+  { value: "95%", label: "Course Completion" },
+  { value: "85%", label: "Career Growth" },
+];
+
+
+
+- Contact Section
+
+ Ready to start your learning journey? Have questions about our
+            courses? We're here to help you succeed every step of the way.
+
+
+- Footer Section
+
+ Empowering learners worldwide with high-quality, accessible
+            education. Transform your future through our expert-led courses and
+            supportive community.
+
+Web Development
+Data Science
+Digital Marketing
+UI/UX Design
+Mobile Development
+Cybersecurity
+
+About Us
+Our Team
+Careers
+Press
+Blog
+Partnerships
+
+Help Center
+Contact Us
+Student Support
+Technical Support
+Community Forum
+Status Page
+
+
+@copyright developed by champion programmers | All rights reserved

@@ -277,7 +277,7 @@ const Courses = () => {
                 </form>
               ) : (
                 <div className="flex flex-col items-center justify-center h-full text-green-600">
-                  <h4 className="text-2xl font-bold">🎉 Success!</h4>
+                  <h4 className="text-2xl font-bold">Success!</h4>
                   <p>You've successfully enrolled in this course.</p>
                 </div>
               )}

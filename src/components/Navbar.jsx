@@ -28,7 +28,7 @@ const Navbar = () => {
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-8">
             {navItems.map((item) => (
-              <button className=" hover:text-indigo-600 transition-colors cursor-pointer">
+              <button className=" hover:text-indigo-600 transition-colors cursor-pointer" key={item.id}>
                 {item.label}
               </button>
             ))}
@@ -54,7 +54,7 @@ const Navbar = () => {
           <div className="md:hidden bg-background/95 backdrop-blur-md border-t border-border">
             <div className="px-2 pt-2 pb-3 space-y-1">
               {navItems.map((item) => (
-                <button className="block px-3 py-2 w-full text-left">
+                <button className="block px-3 py-2 w-full text-left" key={item.id}>
                   {item.label}
                 </button>
               ))}

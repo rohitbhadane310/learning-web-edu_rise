@@ -4,7 +4,7 @@ import { FaComments, FaTimes } from "react-icons/fa";
 const ChatBot = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [messages, setMessages] = useState([
-    { from: "bot", text: "Hi! How can I help you today? 😊" },
+    { from: "bot", text: "Hi! How can I help you today?" },
   ]);
   const [input, setInput] = useState("");
 
@@ -17,7 +17,7 @@ const ChatBot = () => {
     setTimeout(() => {
       setMessages((prev) => [
         ...prev,
-        { from: "bot", text: "Thanks for your message! 🚀" },
+        { from: "bot", text: "Thanks for your message!" },
       ]);
     }, 1000);
 
